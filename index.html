@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{padding: 0px;margin: 0px;gap: 0px;}
+        .imn1{height: 800px;width: 530px;;}
+        body{display: flex;justify-content: space-between;background:linear-gradient(180deg,rgb(103, 103, 235),orange);background-repeat:repeat-x;background-attachment: fixed;}
+        #player1,#player2{display: flex;flex-direction: column;padding-top: 25px;align-items: center;padding-bottom: 40px;;}
+        button{height: 35px;width: 180px;background: linear-gradient(45DEG,rgb(166, 243, 121),rgb(16, 156, 199));font-size: 15px;font-weight: bold;box-shadow: 4px 4px 8px 1.5px;}
+  .container{background-color: white;height: 34rem;margin-top: 30px;padding-top: 30px;border-radius: 10px;}
+  .board{display: grid;grid-template-columns: (3,1fr);}
+  .cell{width: 110px;height: 110px;background-color:white;box-shadow: 1px 1px 6px;border-radius: 7px;display: flex;justify-content: center;align-items: center;font-size: 45px;font-weight: bold;}
+  .cell:hover{background-color: bisque;}
+  .board{display:grid;grid-template-columns: repeat(3,1fr);padding: 20px;gap: 8px;margin-top: 30px;}
+  h1{font-size: 2rem;text-align: center;}
+  #button{text-align: center;padding-top: 10px;}
+  .winning-message{padding-top: 10px;font-size: 25px;font-weight: bolder;}
+ 
+    </style>
+</head>
+<body>
+    <div id="player1">
+        <button id="p1">Player 1</button>
+        <img src="index (2).png" alt="" class="imn1" id="deep1">
+
+    </div>
+    <div class="container">
+        <h1>Tic Tac Toe</h1>
+        <div class="board">
+            <div class="cell" id="0"></div>
+             <div class="cell" id="1"></div>
+              <div class="cell" id="2"></div>
+               <div class="cell" id="3"></div>
+                <div class="cell" id="4"></div>
+                 <div class="cell" id="5"></div>
+                  <div class="cell" id="6"></div>
+                   <div class="cell" id="7"></div>
+                    <div class="cell" id="8"></div>
+        </div>
+        <div id="button"><button id="restartbutton">Restart Game</button>
+        <p class="winning-message" id="winningmessage"></p></div>
+    </div>
+    <div id="player2">
+    <button id="p2">Player 2</button>
+    <img src="index (1).png" alt="" class="imn1 imn3" id="deep2">
+    </div>
+    <script src="tic_tac.js"></script>
+</body>
+</html>
